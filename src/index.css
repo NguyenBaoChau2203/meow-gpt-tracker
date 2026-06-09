@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Quicksand', 'Nunito', sans-serif;
+  --font-quicksand: 'Quicksand', sans-serif;
+  --font-nunito: 'Nunito', sans-serif;
+
+  --color-pink-50: #FFF6F7;
+  --color-pink-100: #FFE4E6;
+  --color-pink-200: #FFC7CC;
+  --color-pink-300: #FFA1AB;
+  --color-pink-400: #FF7B87;
+  --color-pink-500: #FF5263;
+
+  --shadow-soft: 0 10px 30px -5px rgba(255, 183, 194, 0.25);
+  --shadow-soft-lg: 0 20px 40px -10px rgba(255, 183, 194, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-pink-50);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  color: #4A3F41; /* Warm charcoal text */
+}
+
+/* Beautiful custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF6F7;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFA1AB;
+  border-radius: 9999px;
+  border: 2px solid #FFF6F7;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF7B87;
+}
+
+/* Faded repeating cat paw print pattern */
+.paw-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 100 100'%3E%3Cpath fill='%23FF5263' fill-opacity='0.025' d='M50 42 C65 42, 75 52, 75 68 C75 82, 62 92, 50 92 C38 92, 25 82, 25 68 C25 52, 35 42, 50 42 Z M28 30 A9 9 0 1 1 28 12 A9 9 0 1 1 28 30 Z M43 18 A9 9 0 1 1 43 0 A9 9 0 1 1 43 18 Z M57 18 A9 9 0 1 1 57 0 A9 9 0 1 1 57 18 Z M72 30 A9 9 0 1 1 72 12 A9 9 0 1 1 72 30 Z'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
