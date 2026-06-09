@@ -8,4 +8,8 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  server: {
+    port: 5173,
+    strictPort: true, // Prevents Vite from auto-switching to 5174 if 5173 is in use
+  }
 })
